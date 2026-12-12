@@ -8,13 +8,28 @@
 
 </div>
 
-## About
+## I build at the intersection of software and visual craft.
 
-I'm a Computer Engineering student at Indira College of Engineering & Management (SPPU), graduating in 2027. I build software at the intersection of engineering and visual craft, from full-stack applications and media processing tools to practical automation.
+Computer Engineering undergraduate at Indira College of Engineering & Management, SPPU (2027). My interests span applied AI, media systems, full-stack engineering and practical automation.
 
-I'm open to software engineering internships and graduate roles in full-stack development, backend engineering and applied AI.
+**Open to software engineering internships and graduate roles.** 
 
 ## Selected engineering work
+
+<div align="center">
+<a href="https://github.com/Ayan645/clipflow-ai"><img src="./assets/clipflow.svg" width="49%" alt="ClipFlow AI"></a>
+<a href="https://github.com/Ayan645/stremiow"><img src="./assets/stremiow.svg" width="49%" alt="Stremiow"></a>
+<a href="https://github.com/Ayan645/Project-Unfiber"><img src="./assets/unfiber.svg" width="49%" alt="Project Unfiber"></a>
+<a href="https://github.com/Ayan645/ayan-portfolio"><img src="./assets/portfolio.svg" width="49%" alt="Creative portfolio"></a>
+</div>
+
+### Engineering highlights
+
+- **Resource-aware media pipelines:** ClipFlow documents a sequential ML job queue for 8 GB Apple Silicon, streamed FFmpeg rendering and deterministic audio/caption timeline mapping. [Architecture notes](https://github.com/Ayan645/clipflow-ai/blob/main/ARCHITECTURE.md)
+- **API integration and quality assurance:** Stremiow combines an edge proxy, addon protocol and browser playback with a documented 69-check QA run. [Project documentation](https://github.com/Ayan645/stremiow)
+- **Reversible device automation:** Project Unfiber uses non-root ADB operations and includes a restore script. [Source and limitations](https://github.com/Ayan645/Project-Unfiber)
+
+### Project index
 
 | Project | Engineering focus | Stack |
 | :--- | :--- | :--- |
@@ -38,7 +53,7 @@ I'm open to software engineering internships and graduate roles in full-stack de
 
 <sub>Stremiow · A media client combining interface design, API integration and browser playback. [Explore the project documentation](https://github.com/Ayan645/stremiow).</sub>
 
-## Technical toolkit
+## Tools I work with
 
 | Area | Technologies |
 | :--- | :--- |
@@ -49,7 +64,7 @@ I'm open to software engineering internships and graduate roles in full-stack de
 | Development | Git, GitHub, Docker, Linux, macOS, Windows |
 | Media engineering | FFmpeg, Whisper, video processing workflows |
 
-## Experience & recognition
+## Beyond the code
 
 - **Smart India Hackathon 2025:** Grand Finale finalist (team selection).
 - **Google Developer Groups on Campus:** Member since September 2024.
