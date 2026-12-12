@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+<title id="title">Ayan Sheikh - Software engineering and creative technology</title><desc id="desc">Dark editorial banner with geometric signal lines and warm ivory typography.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#15191e"/><stop offset="1" stop-color="#090c10"/></linearGradient><pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#95a7b5" stroke-opacity=".08"/></pattern><clipPath id="clip"><rect width="1200" height="300" rx="18"/></clipPath></defs>
+<g clip-path="url(#clip)"><rect width="1200" height="300" fill="url(#bg)"/><rect width="1200" height="300" fill="url(#grid)"/>
+<g fill="none" stroke="#83d7bd" stroke-opacity=".25"><circle cx="1080" cy="150" r="184"/><circle cx="1080" cy="150" r="144"/><circle cx="1080" cy="150" r="104"/><circle cx="1080" cy="150" r="64"/><path d="M830 150h370M1080 0v300"/><path d="M950 260l130-110 120-50" stroke-width="2"/></g>
+<circle cx="1080" cy="150" r="5" fill="#83d7bd"/><circle cx="950" cy="260" r="4" fill="#83d7bd"/><rect x="46" y="42" width="8" height="8" rx="2" fill="#83d7bd"/>
+<text x="67" y="50" font-family="monospace" font-size="15" letter-spacing="2.5" fill="#83d7bd">ENGINEERING / CREATIVE TECHNOLOGY</text>
+<text x="44" y="142" font-family="Arial,Helvetica,sans-serif" font-size="76" font-weight="700" letter-spacing="-3" fill="#f4f1e9">Ayan Sheikh.</text>
+<text x="48" y="190" font-family="Arial,Helvetica,sans-serif" font-size="25" fill="#b6c0c7">Full-stack applications. Applied AI. Media systems.</text>
+<path d="M48 224H810" stroke="#aab7c4" stroke-opacity=".3"/><text x="48" y="259" font-family="monospace" font-size="15" letter-spacing="1.4" fill="#b6c0c7">PUNE, INDIA  /  B.E. COMPUTER ENGINEERING  /  2027</text></g></svg>
