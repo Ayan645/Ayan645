@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 414" width="720" height="414" role="img" aria-labelledby="heading desc">
+<title id="heading">CineBlack</title>
+<desc id="desc">A near-black test pattern and the glow around an eclipsed disc.</desc>
+<defs>
+<clipPath id="frame"><rect x="0" y="0" width="720" height="414" rx="18" fill="white" /></clipPath>
+<radialGradient id="eclipse" ><stop offset="0" stop-color="#ffecbb" stop-opacity="1"/><stop offset="0.33" stop-color="#ffebcb" stop-opacity="1"/><stop offset="0.46" stop-color="#ff702b" stop-opacity="1"/><stop offset="0.55" stop-color="#e44616" stop-opacity="1"/><stop offset="0.78" stop-color="#7c200b" stop-opacity="0.47"/><stop offset="1" stop-color="#341206" stop-opacity="0"/></radialGradient>
+<radialGradient id="dark" ><stop offset="0" stop-color="#040408" stop-opacity="1"/><stop offset="0.72" stop-color="#060608" stop-opacity="1"/><stop offset="0.98" stop-color="#16171a" stop-opacity="1"/><stop offset="1" stop-color="#06080b" stop-opacity="1"/></radialGradient>
+</defs>
+<g clip-path="url(#frame)">
+<rect x="0" y="0" width="720" height="240" rx="0" fill="#0b0c0e" />
+<rect x="0" y="0" width="48" height="225" rx="0" fill="white" opacity="0.01"/>
+<rect x="48" y="0" width="48" height="225" rx="0" fill="white" opacity="0.01"/>
+<rect x="96" y="0" width="48" height="225" rx="0" fill="white" opacity="0.01"/>
+<rect x="144" y="0" width="48" height="225" rx="0" fill="white" opacity="0.01"/>
+<rect x="192" y="0" width="48" height="225" rx="0" fill="white" opacity="0.02"/>
+<rect x="240" y="0" width="48" height="225" rx="0" fill="white" opacity="0.02"/>
+<rect x="288" y="0" width="48" height="225" rx="0" fill="white" opacity="0.04"/>
+<rect x="336" y="0" width="48" height="225" rx="0" fill="white" opacity="0.05"/>
+<rect x="384" y="0" width="48" height="225" rx="0" fill="white" opacity="0.07"/>
+<rect x="432" y="0" width="48" height="225" rx="0" fill="white" opacity="0.1"/>
+<rect x="480" y="0" width="48" height="225" rx="0" fill="white" opacity="0.13"/>
+<rect x="528" y="0" width="48" height="225" rx="0" fill="white" opacity="0.17"/>
+<rect x="576" y="0" width="48" height="225" rx="0" fill="white" opacity="0.23"/>
+<rect x="624" y="0" width="48" height="225" rx="0" fill="white" opacity="0.29"/>
+<rect x="672" y="0" width="48" height="225" rx="0" fill="white" opacity="0.36"/>
+<g transform="translate(360 124)" ><circle r="280" fill="url(#eclipse)" stroke="none" stroke-width="1" /><circle r="124" fill="none" stroke="#fffee8" stroke-width="2.5" /><g transform="translate(-7 -4)" ><circle r="122" fill="url(#dark)" stroke="none" stroke-width="1" /></g></g>
+<g transform="translate(360 123)" ><circle r="171" fill="none" stroke="#f5ece0" stroke-width="1.6" opacity=".3"/><circle r="177.5" fill="none" stroke="#e7e6da" stroke-width="9" stroke-dasharray="1.6 7.6939" opacity="0.54"/></g>
+<path fill="none" d="M0 123H227M493 123H720M360 100V146M337 123H383" stroke="#f5f0e5" stroke-width="1.7" opacity=".65"/>
+<path fill="none" d="M39 62v-24h24M657 38h24v24M39 162v24h24M657 186h24v-24" stroke="#f5f0e5" stroke-width="3" />
+<rect x="0" y="223" width="720" height="191" rx="0" fill="#191a1c" />
+<path fill="none" d="M0 223H720" stroke="#4b4b4b" stroke-width="1.6" />
+<text x="38" y="278" font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="21" letter-spacing="2.1" text-anchor="start" fill="#ff8356" >01  /  UNDER RESEARCH</text>
+<g transform="translate(34 372)" ><path fill="#f5f0e5" d="M32.5 1.4Q19.8 1.4 12.3 -5.7Q4.9 -12.8 4.9 -26V-42.5Q4.9 -55.7 12.3 -62.8Q19.8 -69.9 32.5 -69.9Q45.1 -69.9 52.1 -63Q59 -56.1 59 -44.1V-43.5H46.2V-44.5Q46.2 -50.5 42.8 -54.5Q39.5 -58.4 32.5 -58.4Q25.7 -58.4 21.7 -54.2Q17.8 -49.9 17.8 -42.7V-25.9Q17.8 -18.7 21.7 -14.4Q25.7 -10.2 32.5 -10.2Q39.5 -10.2 42.8 -14.2Q46.2 -18.1 46.2 -24.1V-25.9H59V-24.5Q59 -12.4 52.1 -5.5Q45.1 1.4 32.5 1.4ZM65.5 0V-48.6H77.9V0ZM71.7 -54.3Q68.4 -54.3 66.1 -56.4Q63.8 -58.6 63.8 -62.1Q63.8 -65.6 66.1 -67.8Q68.4 -69.9 71.7 -69.9Q75.1 -69.9 77.4 -67.8Q79.6 -65.6 79.6 -62.1Q79.6 -58.6 77.4 -56.4Q75.1 -54.3 71.7 -54.3ZM87.2 0V-48.6H99.3V-42.2H101.1Q102.2 -44.8 105.5 -47.1Q108.7 -49.4 115.3 -49.4Q120.9 -49.4 125.2 -46.8Q129.5 -44.2 131.8 -39.6Q134.2 -35.1 134.2 -29V0H121.8V-28Q121.8 -33.5 119.1 -36.2Q116.4 -39 111.4 -39Q105.8 -39 102.6 -35.2Q99.5 -31.4 99.5 -24.7V0ZM165.2 1.4Q158 1.4 152.4 -1.7Q146.9 -4.8 143.8 -10.4Q140.7 -16.1 140.7 -23.7V-24.9Q140.7 -32.5 143.8 -38.1Q146.8 -43.8 152.3 -46.9Q157.8 -49.9 165 -49.9Q172.2 -49.9 177.5 -46.8Q182.7 -43.6 185.7 -37.9Q188.6 -32.3 188.6 -24.9V-20.7H153.3Q153.5 -15.7 157 -12.5Q160.5 -9.4 165.6 -9.4Q170.8 -9.4 173.2 -11.7Q175.7 -13.9 177 -16.6L187.1 -11.4Q185.7 -8.8 183.1 -5.8Q180.5 -2.8 176.2 -0.7Q171.9 1.4 165.2 1.4ZM153.4 -29.9H176.1Q175.7 -34.1 172.7 -36.6Q169.7 -39.2 164.9 -39.2Q159.9 -39.2 157 -36.6Q154 -34.1 153.4 -29.9ZM192.8 0V-11.4H201.8V-57.2H192.8V-68.6H228.1Q234.4 -68.6 239 -66.4Q243.7 -64.3 246.3 -60.5Q248.8 -56.6 248.8 -51.2V-50.2Q248.8 -45.5 247.1 -42.6Q245.3 -39.6 242.9 -37.9Q240.5 -36.3 238.4 -35.6V-33.9Q240.5 -33.3 243.1 -31.7Q245.6 -30.1 247.4 -27Q249.2 -24 249.2 -19.1V-18.1Q249.2 -12.4 246.6 -8.4Q243.9 -4.3 239.3 -2.2Q234.6 0 228.5 0ZM214.8 -11.8H226.9Q231.1 -11.8 233.7 -13.8Q236.3 -15.9 236.3 -19.7V-20.7Q236.3 -24.5 233.8 -26.5Q231.2 -28.6 226.9 -28.6H214.8ZM214.8 -40.3H226.7Q230.7 -40.3 233.3 -42.4Q235.9 -44.5 235.9 -48.1V-49.1Q235.9 -52.8 233.4 -54.8Q230.8 -56.8 226.7 -56.8H214.8ZM255.8 0V-68.6H268.1V0ZM292.5 1.4Q287.3 1.4 283.2 -0.4Q279.1 -2.3 276.7 -5.7Q274.3 -9.2 274.3 -14.2Q274.3 -19.2 276.7 -22.6Q279.1 -26 283.4 -27.7Q287.6 -29.4 293.1 -29.4H306.4V-32.1Q306.4 -35.5 304.3 -37.8Q302.1 -40 297.4 -40Q292.8 -40 290.6 -37.9Q288.3 -35.7 287.6 -32.4L276.3 -36.2Q277.4 -40 280 -43Q282.6 -46.1 287 -48Q291.3 -49.9 297.6 -49.9Q307.2 -49.9 312.8 -45.1Q318.4 -40.3 318.4 -31.2V-13.1Q318.4 -10.2 321.1 -10.2H325V0H316.8Q313.2 0 310.8 -1.8Q308.5 -3.5 308.5 -6.5V-6.6H306.6Q306.2 -5.4 304.9 -3.5Q303.5 -1.6 300.6 -0.1Q297.6 1.4 292.5 1.4ZM294.7 -8.6Q299.9 -8.6 303.1 -11.5Q306.4 -14.4 306.4 -19.2V-20.2H294Q290.6 -20.2 288.6 -18.7Q286.6 -17.2 286.6 -14.6Q286.6 -11.9 288.7 -10.3Q290.8 -8.6 294.7 -8.6ZM352.5 1.4Q345.4 1.4 339.7 -1.6Q333.9 -4.5 330.6 -10.1Q327.3 -15.7 327.3 -23.6V-25Q327.3 -32.9 330.6 -38.5Q333.9 -44.1 339.7 -47Q345.4 -49.9 352.5 -49.9Q359.4 -49.9 364.4 -47.5Q369.4 -45 372.5 -40.8Q375.6 -36.5 376.5 -31.1L364.6 -28.6Q364.2 -31.5 362.8 -33.9Q361.5 -36.2 359 -37.6Q356.5 -39 352.8 -39Q349 -39 346 -37.4Q343.1 -35.7 341.3 -32.6Q339.6 -29.4 339.6 -24.8V-23.8Q339.6 -19.2 341.3 -16Q343.1 -12.8 346 -11.2Q349 -9.6 352.8 -9.6Q358.3 -9.6 361.2 -12.5Q364.1 -15.4 364.9 -20.1L376.8 -17.2Q375.6 -12 372.5 -7.8Q369.4 -3.5 364.4 -1.1Q359.4 1.4 352.5 1.4ZM382.6 0V-68.6H395V-30.7H396.7L412.8 -48.6H428.8L406.4 -25.1L429.6 0H413.8L396.7 -19.3H395V0Z" /></g>
+<g transform="translate(631 322)" ><path fill="none" d="M0 43L43 0H0M43 0V43" stroke="#f5f0e5" stroke-width="6" /></g>
+</g>
+</svg>
