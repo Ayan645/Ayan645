@@ -27,14 +27,14 @@ I built **[Stremiow](https://github.com/Ayan645/stremiow)** in Next.js and TypeS
 
 [Timing code](https://github.com/Ayan645/clipflow-ai/blob/c52a14033bc7b73fff664f58c7962522dddcb338/backend/clipflow/services/editor.py#L736-L836) &nbsp; / &nbsp; [Test](https://github.com/Ayan645/clipflow-ai/blob/c52a14033bc7b73fff664f58c7962522dddcb338/backend/tests/test_editor_and_video.py#L11-L36) &nbsp; / &nbsp; [Architecture](https://github.com/Ayan645/clipflow-ai/blob/main/ARCHITECTURE.md)
 
-## Upcoming projects
+## Research projects
 
 <p align="center">
   <a href="https://github.com/Ayan645/Ayan645/blob/main/research/cineblack.md"><img src="./assets/cineblack.jpg" width="49%" alt="CineBlack · Under research · Ingrid Bergman and Humphrey Bogart in Casablanca"></a>
   <a href="https://github.com/Ayan645/Ayan645/blob/main/research/transitlens.md"><img src="./assets/transitlens.jpg" width="49%" alt="TransitLens AI · Under research · Mumbai’s Chhatrapati Shivaji Maharaj Terminus at night"></a>
 </p>
 
-**[CineBlack](https://github.com/Ayan645/Ayan645/blob/main/research/cineblack.md)** · Can a dark scene look deeper on an LCD TV without losing the folds in a black jacket?
+**[CineBlack](https://github.com/Ayan645/Ayan645/blob/main/research/cineblack.md)** · I’m researching whether a scene-aware tone curve can make dark scenes look deeper on an LCD without hiding the folds of a black jacket.
 
 **[TransitLens AI](https://github.com/Ayan645/Ayan645/blob/main/research/transitlens.md)** · Can a traveller find the right platform from a photo of a sign they can’t read?
 

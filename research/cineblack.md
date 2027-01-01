@@ -4,11 +4,13 @@
 
 **Under research** &nbsp; · &nbsp; LCD displays and video processing
 
-In a night scene, a black jacket can look grey. Turn the brightness down too far and the jacket becomes a silhouette. I want to find out how much of that grey cast I can remove while keeping the folds visible.
+**Can a dark scene look deeper on an LCD without losing the folds in a black jacket?**
 
-## First experiment
+A jacket that should look black can look grey. Turn the brightness down too far and it becomes a silhouette. CineBlack compares two ways to darken a scene against the original picture, with the TV settings held constant.
 
-I’ll compare three versions of the same short sequence on one LCD TV. The sequence will include a near-black step chart, a dim interior with a dark jacket and a cut to a bright window.
+## Experiment design
+
+The test uses one short sequence on one LCD TV. A near-black step chart checks whether adjacent shades stay distinct. A jacket in a dim room tests texture, and a cut to a bright window tests how quickly the picture settles.
 
 | Version | What changes | What I’ll look for |
 | --- | --- | --- |
@@ -20,8 +22,14 @@ I’ll keep the room lighting, picture mode and input range the same across runs
 
 ## What would count as progress?
 
-A version has to look darker in a blind comparison while preserving the steps visible in the reference, the texture of the jacket and the detail in the window. If it only looks better on a still frame, it fails the motion test.
+I’ll compare each version with the original using three questions.
+
+1. **Shadows** · Does the room look darker while every step visible in the original stays visible?
+2. **Texture** · Can I still see the jacket folds and the detail in the window?
+3. **Motion** · Does the cut feel natural, without flicker or a delayed change in brightness?
+
+A darker picture only counts as progress if it passes all three checks.
 
 Changing pixel values and controlling the TV’s physical backlight are separate experiments. I’ll reserve any claim about a lower measured black level for a test with a light meter.
 
-*Planned output · A repeatable comparison clip and a shot-by-shot record of where the treatment helps or hurts.*
+*The viewing record will pair each observation with a shot and timecode.*
